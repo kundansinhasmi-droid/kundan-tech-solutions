@@ -1,0 +1,6 @@
+{
+  "name": "Kundan Tech Solutions",
+  "description": "Digital storefront and e-commerce catalog platform for local clothing, boutique, and retail merchants in Sitamarhi, Bihar.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
